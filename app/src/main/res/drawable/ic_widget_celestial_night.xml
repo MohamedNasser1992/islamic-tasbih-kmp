@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <path android:pathData="M24,24 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="24"
+                android:centerY="24"
+                android:gradientRadius="17"
+                android:startColor="#4DF7DF94"
+                android:endColor="#00F7DF94" />
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Crescent Moon -->
+    <path android:pathData="M27.5,11 C19.5,11 13,17.5 13,25.5 C13,33.5 19.5,40 27.5,40 C31.4,40 34.9,38.5 37.5,36 C31.5,36.2 26.5,31.3 26.5,25.2 C26.5,19.3 31.1,14.5 36.9,14.1 C34.3,12.1 31.1,11 27.5,11 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="16"
+                android:startY="12"
+                android:endX="33"
+                android:endY="39"
+                android:startColor="#FFF5C3"
+                android:endColor="#DDA53A" />
+        </aapt:attr>
+    </path>
+
+    <!-- 8-point subtle Islamic star accent -->
+    <path
+        android:fillColor="#F7DF94"
+        android:pathData="M36,16 L37,18.5 L39.5,19.5 L37,20.5 L36,23 L35,20.5 L32.5,19.5 L35,18.5 Z" />
+</vector>

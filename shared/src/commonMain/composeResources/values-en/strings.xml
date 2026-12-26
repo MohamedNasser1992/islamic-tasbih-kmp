@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Tasbih &amp; Worship</string>
+    <string name="tab_tasbih">Tasbih</string>
+    <string name="tab_adhkar">Adhkar</string>
+    <string name="tab_prayer">Prayers</string>
+    <string name="tab_tools">Tools</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tasbih_free_mode">Free Tasbih</string>
+    <string name="tasbih_tap_hint">Tap the circle to count</string>
+    <string name="tasbih_today_total">Today Total</string>
+    <string name="tasbih_reset">Reset</string>
+    <string name="adhkar_add">Add Dhikr</string>
+    <string name="adhkar_listen">Listen</string>
+    <string name="adhkar_use_in_tasbih">Use in Tasbih</string>
+    <string name="prayer_refresh">Refresh</string>
+    <string name="prayer_today_tracker">Today's Prayers</string>
+    <string name="qibla_title">Qibla Direction</string>
+    <string name="hijri_title">Hijri Calendar</string>
+    <string name="reminders_title">Adhkar Alarms</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_haptics">Haptic feedback on tasbih</string>
+    <string name="settings_speak_on_tap">Read dhikr aloud on tap</string>
+    <string name="about_title">About &amp; Ongoing Charity</string>
+</resources>

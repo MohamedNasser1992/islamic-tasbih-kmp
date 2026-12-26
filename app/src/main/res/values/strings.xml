@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مسبحة و عبادة</string>
+
+    <!-- Navigation -->
+    <string name="nav_tasbih">التسبيح</string>
+    <string name="nav_adhkar">الأذكار</string>
+    <string name="nav_prayer">المواقيت</string>
+    <string name="nav_quran">المصحف</string>
+    <string name="nav_more">المزيد</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_hijri">الهجري</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="cd_open_settings">فتح الإعدادات</string>
+    <string name="cd_navigate_back">الرجوع</string>
+
+    <!-- Common -->
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="undo">تراجع</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="refresh">تحديث</string>
+    <string name="confirm">تأكيد</string>
+    <string name="close">إغلاق</string>
+    <string name="on">مفعّل</string>
+    <string name="off">معطّل</string>
+
+    <!-- Tasbih Screen -->
+    <string name="tasbih_title">المسبحة</string>
+    <string name="tasbih_free_mode">التسبيح الحر</string>
+    <string name="tasbih_switch_to_free">العودة للتسبيح الحر</string>
+    <string name="tasbih_choose_dhikr">اختيار ذكر</string>
+    <string name="tasbih_goal_label">الهدف: %1$s</string>
+    <string name="tasbih_today_total">مجموع اليوم: %1$s</string>
+    <string name="tasbih_goal_reached_badge">تم إتمام الهدف</string>
+    <string name="tasbih_goal_reached_announcement">ما شاء الله، أتممت الهدف</string>
+    <string name="tasbih_tap_hint">اضغط في أي مكان داخل الدائرة للتسبيح</string>
+    <string name="tasbih_reset">إعادة تعيين</string>
+    <string name="tasbih_reset_dialog_title">إعادة تعيين العداد؟</string>
+    <string name="tasbih_reset_dialog_message">سيتم تصفير العداد الحالي (%1$s). هل تريد المتابعة؟</string>
+    <string name="tasbih_change_goal">تعديل الهدف</string>
+    <string name="tasbih_goal_dialog_title">تعديل الهدف اليومي</string>
+    <string name="tasbih_goal_dialog_hint">أدخل عدداً من ١ إلى ٩٩٩</string>
+    <string name="tasbih_goal_invalid">الرجاء إدخال عدد صحيح بين ١ و ٩٩٩</string>
+    <string name="tasbih_counter_cd">العدد الحالي: %1$s، الهدف: %2$s</string>
+    <string name="tasbih_counter_with_dhikr_cd">%1$s. العدد الحالي: %2$s، الهدف: %3$s</string>
+    <string name="tasbih_counter_verbose_cd">%1$s. العدد الحالي: %2$s من %3$s، المتبقي: %4$s</string>
+    <string name="tasbih_counter_verbose_reached_cd">%1$s. العدد الحالي: %2$s من %3$s، تم إتمام الهدف</string>
+    <string name="tasbih_action_reset">إعادة تعيين</string>
+    <string name="tasbih_sound_on_cd">تشغيل صوت النقرة عند التسبيح، مفعّل</string>
+    <string name="tasbih_sound_off_cd">تشغيل صوت النقرة عند التسبيح، معطّل</string>
+    <string name="tasbih_sound_label">صوت النقرة</string>
+
+    <!-- Adhkar Screen -->
+    <string name="adhkar_title">الأذكار</string>
+    <string name="adhkar_add_cd">إضافة ذكر جديد</string>
+    <string name="adhkar_edit_title">تعديل الذكر</string>
+    <string name="adhkar_add_title">إضافة ذكر جديد</string>
+    <string name="adhkar_text_label">نص الذكر</string>
+    <string name="adhkar_text_hint">اكتب الذكر هنا باللغة العربية…</string>
+    <string name="adhkar_text_required">نص الذكر مطلوب</string>
+    <string name="adhkar_target_label">العدد المطلوب (اختياري، الافتراضي ٣٣)</string>
+    <string name="adhkar_target_hint">٣٣</string>
+    <string name="adhkar_target_invalid">الرجاء إدخال عدد بين ١ و ٩٩٩٩</string>
+    <string name="adhkar_category_label">التصنيف</string>
+    <string name="category_all">الكل</string>
+    <string name="category_morning">أذكار الصباح</string>
+    <string name="category_evening">أذكار المساء</string>
+    <string name="category_general">أذكار عامة</string>
+    <string name="category_custom">أذكار مخصصة</string>
+    <string name="adhkar_active_badge">نشط حالياً</string>
+    <string name="adhkar_select_action">تعيين في المسبحة</string>
+    <string name="adhkar_reset_progress">تصفير التقدم</string>
+    <string name="adhkar_more_options_cd">خيارات إضافية للذكر</string>
+    <string name="adhkar_deleted_snackbar">تم حذف الذكر</string>
+    <string name="adhkar_empty_state">لا توجد أذكار في هذا التصنيف حالياً</string>
+    <string name="adhkar_selected_announcement">تم اختيار الذكر: %1$s</string>
+    <string name="adhkar_row_cd">%1$s، التصنيف: %2$s، التقدم: %3$s من %4$s</string>
+    <string name="adhkar_row_active_cd">%1$s، نشط حالياً، التصنيف: %2$s، التقدم: %3$s من %4$s</string>
+    <string name="adhkar_progress_text">%1$s / %2$s</string>
+    <string name="adhkar_delete_confirm_title">تأكيد حذف الذكر؟</string>
+    <string name="adhkar_delete_confirm_message">هل تريد حذف «%1$s»؟</string>
+    <string name="adhkar_reset_confirm_title">تأكيد تصفير التقدم؟</string>
+    <string name="adhkar_reset_confirm_message">هل تريد تصفير عداد «%1$s»؟</string>
+
+    <!-- Prayer Times Screen -->
+    <string name="prayer_title">مواقيت الصلاة</string>
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+    <string name="prayer_next_badge">الصلاة القادمة</string>
+    <string name="prayer_countdown_label">متبقي على صلاة %1$s</string>
+    <string name="prayer_countdown_hm">%1$s ساعة و %2$s دقيقة</string>
+    <string name="prayer_countdown_m">%1$s دقيقة</string>
+    <string name="prayer_countdown_less_minute">أقل من دقيقة</string>
+    <string name="prayer_last_updated">آخر تحديث: %1$s</string>
+    <string name="prayer_cached_offline_notice">تعذّر الاتصال بالخادم، يتم عرض آخر مواقيت محفوظة.</string>
+    <string name="prayer_method_label">طريقة الحساب</string>
+    <string name="method_auto">تلقائي حسب الموقع</string>
+    <string name="method_umm_al_qura">أم القرى (مكة المكرمة)</string>
+    <string name="method_mwl">رابطة العالم الإسلامي</string>
+    <string name="method_egypt">الهيئة المصرية العامة للمساحة</string>
+    <string name="method_karachi">جامعة العلوم الإسلامية (كراتشي)</string>
+    <string name="method_isna">الجمعية الإسلامية لأمريكا الشمالية (ISNA)</string>
+    <string name="prayer_location_current">موقعك الحالي</string>
+    <string name="prayer_location_missing_title">تعذّر تحديد الموقع</string>
+    <string name="prayer_location_missing_body">نحتاج إذن الموقع التقريبي (على مستوى المدينة فقط) لحساب مواقيت الصلاة واتجاه القبلة بدقة. لا يتم حفظ سجل لموقعك.</string>
+    <string name="prayer_grant_location">السماح بالموقع</string>
+    <string name="prayer_open_location_settings">إعدادات الموقع</string>
+    <string name="prayer_choose_city">اختيار مدينة يدوياً</string>
+    <string name="prayer_city_picker_title">اختر المدينة</string>
+    <string name="prayer_city_search_hint">ابحث عن مدينة أو دولة…</string>
+    <string name="prayer_row_cd">صلاة %1$s الساعة %2$s</string>
+    <string name="prayer_row_next_cd">الصلاة القادمة: صلاة %1$s الساعة %2$s</string>
+    <string name="prayer_refresh_cd">تحديث مواقيت الصلاة</string>
+    <string name="prayer_loading">جارٍ تحميل مواقيت الصلاة…</string>
+
+    <!-- Notifications & Channels -->
+    <string name="notif_channel_name">تنبيه صلاة %1$s</string>
+    <string name="notif_channel_desc">إشعار صوتي واهتزاز عند دخول وقت صلاة %1$s</string>
+    <string name="notif_prayer_title">حان الآن موعد صلاة %1$s</string>
+    <string name="notif_prayer_body">تقبّل الله طاعتكم — الوقت: %1$s</string>
+    <string name="notif_test_title">تجربة تنبيه الأذان</string>
+    <string name="notif_test_body">يعمل التنبيه الصوتي والاهتزاز بنجاح.</string>
+    <string name="perm_notif_rationale_title">تفعيل إشعارات الأذان</string>
+    <string name="perm_notif_rationale_body">لتصلك تنبيهات دخول أوقات الصلاة في موعدها، يرجى السماح بالإشعارات.</string>
+    <string name="perm_exact_alarm_title">التنبيه الدقيق لمواقيت الصلاة</string>
+    <string name="perm_exact_alarm_body">على نظام أندرويد ١٢ فما فوق، يمنح هذا الإذن دقة التنبيه عند دخول وقت الصلاة تماماً. في حال عدم منحه، قد يتأخر التنبيه بضع دقائق.</string>
+    <string name="perm_open_settings">فتح الإعدادات</string>
+    <string name="perm_allow">سماح</string>
+
+    <!-- Qibla Screen -->
+    <string name="qibla_title">اتجاه القبلة</string>
+    <string name="qibla_bearing_label">اتجاه القبلة: %1$s° من الشمال</string>
+    <string name="qibla_bearing_cd">اتجاه القبلة: %1$s درجة من الشمال</string>
+    <string name="qibla_heading_label">اتجاه الجهاز الحالي: %1$s°</string>
+    <string name="qibla_distance_label">المسافة إلى الكعبة المشرفة: %1$s كم</string>
+    <string name="qibla_aligned">أنت متجه نحو القبلة الآن</string>
+    <string name="qibla_turn_right">أدِر الجهاز لليمين %1$s°</string>
+    <string name="qibla_turn_left">أدِر الجهاز لليسار %1$s°</string>
+    <string name="qibla_accuracy_high">دقة الاتجاه: عالية</string>
+    <string name="qibla_accuracy_medium">دقة الاتجاه: متوسطة</string>
+    <string name="qibla_accuracy_low">دقة الاتجاه: منخفضة</string>
+    <string name="qibla_calibration_hint">حرّك الجهاز على شكل رقم ٨ لمعايرة البوصلة</string>
+    <string name="qibla_no_sensor_notice">هذا الجهاز لا يدعم مستشعر البوصلة. يمكنك الاستعانة بالزاوية الرقمية أعلاه.</string>
+    <string name="qibla_compass_cd">بوصلة القبلة. اتجاه القبلة: %1$s درجة من الشمال. %2$s</string>
+    <string name="qibla_north_short">ش</string>
+    <string name="qibla_east_short">ق</string>
+    <string name="qibla_south_short">ج</string>
+    <string name="qibla_west_short">غ</string>
+
+    <!-- Hijri Calendar Screen -->
+    <string name="hijri_title">التقويم الهجري</string>
+    <string name="hijri_year_suffix">هـ</string>
+    <string name="hijri_gregorian_label">الموافق ميلادياً: %1$s</string>
+    <string name="hijri_correction_title">تصحيح التاريخ الهجري</string>
+    <string name="hijri_correction_desc">يتم تعديل اليوم يدوياً لمطابقة رؤية الهلال المحلية (-٢ إلى +٢ يوم).</string>
+    <string name="hijri_adjusted_plus">معدّل يدوياً: +%1$s يوم</string>
+    <string name="hijri_adjusted_minus">معدّل يدوياً: -%1$s يوم</string>
+    <string name="hijri_offset_option_cd">تعديل التاريخ الهجري بمقدار %1$s يوم</string>
+    <string name="hijri_date_cd">التاريخ الهجري: %1$s، الموافق ميلادياً: %2$s</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_tasbih">إعدادات المسبحة</string>
+    <string name="settings_haptic_label">الاهتزاز عند التسبيح</string>
+    <string name="settings_sound_label">صوت النقرة عند التسبيح</string>
+    <string name="settings_restore_adhkar">استعادة الأذكار الافتراضية</string>
+    <string name="settings_adhkar_restored">تمت استعادة الأذكار الافتراضية</string>
+    <string name="settings_section_notifications">تنبيهات الصلاة (الأذان)</string>
+    <string name="settings_notifications_master">تفعيل تنبيهات أوقات الصلاة</string>
+    <string name="settings_prayer_sound_toggle">تنبيه صوتي — %1$s</string>
+    <string name="settings_test_notification">تجربة التنبيه بعد دقيقتين</string>
+    <string name="settings_test_notification_now">تجربة صوت واهتزاز التنبيه الآن</string>
+    <string name="settings_test_scheduled">تم جدولة تنبيه تجريبي بعد دقيقتين</string>
+    <string name="settings_section_prayer">مواقيت الصلاة</string>
+    <string name="settings_section_language">اللغة</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="lang_system">لغة النظام</string>
+    <string name="settings_section_privacy">الخصوصية والبيانات</string>
+    <string name="settings_privacy_note">تطبيق عبادة خالٍ تماماً من الإعلانات والتتبع. جميع أذكارك وإعداداتك محفوظة محلياً على جهازك، ولا تُرسل الإحداثيات التقريبية إلا لخدمة AlAdhan لجلب مواقيت الصلاة دون تخزين سجل مواقع.</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_screen_title">شاشة الترحيب</string>
+    <string name="welcome_title">مسبحة و عبادة</string>
+    <string name="welcome_greeting">بسم الله الرحمن الرحيم</string>
+    <string name="welcome_start">ابدأ</string>
+    <string name="welcome_settings">الإعدادات</string>
+    <string name="welcome_dont_show_again">لا تُظهر هذه الشاشة مرة أخرى</string>
+    <string name="welcome_logo_description">شعار التطبيق</string>
+
+    <!-- Accessibility & TalkBack Settings -->
+    <string name="settings_section_accessibility">إمكانية الوصول</string>
+    <string name="settings_haptics_title">الاهتزاز عند التسبيح</string>
+    <string name="settings_accessibility_mode_title">وضع إمكانية الوصول المحسّن</string>
+    <string name="settings_accessibility_mode_subtitle">يزيد حجم الأزرار ويكثر التنبيهات الصوتية</string>
+    <string name="settings_show_welcome_title">إظهار شاشة الترحيب</string>
+    <string name="settings_open_talkback">فتح إعدادات TalkBack في النظام</string>
+    <string name="settings_talkback_note">TalkBack خدمة نظام — يجب تفعيلها من إعدادات أندرويد</string>
+    <string name="settings_talkback_instructions">تعليمات تفعيل TalkBack</string>
+    <string name="settings_talkback_active_banner">TalkBack مفعّل حالياً في النظام</string>
+    <string name="talkback_instructions_body">١. افتح إعدادات الهاتف\n٢. اذهب إلى «إمكانية الوصول» (Accessibility)\n٣. اختر «TalkBack»\n٤. فعّل الخدمة\n\nيمكنك إيقافها بنفس الطريقة في أي وقت.</string>
+
+    <!-- About Section -->
+    <string name="settings_section_about">حول التطبيق</string>
+    <string name="settings_version_short">الإصدار %1$s</string>
+    <string name="settings_about_version">الإصدار %1$s — تطبيق عبادة مجاني بلا إعلانات أو تتبع</string>
+
+    <!-- More Tools Hub -->
+    <string name="more_title">المزيد</string>
+    <string name="more_qibla_subtitle">بوصلة القبلة نحو الكعبة المشرفة</string>
+    <string name="more_hijri_subtitle">التاريخ الهجري والميلادي مع تصحيح اليوم</string>
+    <string name="more_settings_subtitle">التنبيهات واللغة وإمكانية الوصول</string>
+
+    <!-- Prayer Tracking & Weekly / Monthly Summary -->
+    <string name="prayer_tab_today_track">اليوم والتتبع</string>
+    <string name="prayer_tab_summary">ملخص التتبع</string>
+    <string name="prayer_status_not_logged">لم تُسجَّل</string>
+    <string name="prayer_status_on_time">في وقتها</string>
+    <string name="prayer_status_late">قضاء</string>
+    <string name="prayer_status_missed">فاتت</string>
+    <string name="prayer_tracker_section_title">متابعة الصلوات الخمس</string>
+    <string name="prayer_tracker_today_label">اليوم</string>
+    <string name="prayer_tracker_daily_ratio">%1$s / %2$s صلوات</string>
+    <string name="prayer_tracker_prev_day_cd">اليوم السابق</string>
+    <string name="prayer_tracker_next_day_cd">اليوم التالي</string>
+    <string name="prayer_tracker_back_to_today">العودة إلى اليوم</string>
+    <string name="prayer_tracker_reminder_active_note">تذكير تسجيل الصلاة مفعّل (بعد ٣٠ دقيقة من كل صلاة)</string>
+    <string name="prayer_tracker_status_line">حالة %1$s: %2$s</string>
+    <string name="prayer_tracker_chip_cd">%1$s، خيار %2$s، %3$s</string>
+    <string name="prayer_summary_weekly">ملخص أسبوعي</string>
+    <string name="prayer_summary_monthly">ملخص شهري</string>
+    <string name="prayer_summary_this_week">الأسبوع الحالي</string>
+    <string name="prayer_summary_prev_period_cd">الفترة السابقة</string>
+    <string name="prayer_summary_next_period_cd">الفترة التالية</string>
+    <string name="prayer_summary_overall_title">نسبة الالتزام في الفترة</string>
+    <string name="prayer_summary_overall_value">%1$s من %2$s صلاة (%3$s٪)</string>
+    <string name="prayer_summary_stat_on_time">في وقتها: %1$s</string>
+    <string name="prayer_summary_stat_late">قضاء: %1$s</string>
+    <string name="prayer_summary_stat_missed">فاتت: %1$s</string>
+    <string name="prayer_summary_stat_streak">السلسلة: %1$s يوم</string>
+    <string name="prayer_summary_per_prayer_title">التفصيل حسب الصلوات الخمس</string>
+    <string name="prayer_summary_daily_log_title">السجل اليومي</string>
+    <string name="prayer_summary_daily_tap_hint">اضغط على أي يوم لتعديل سجل صلواته</string>
+    <string name="prayer_summary_prayer_cd">%1$s: صُلّيت %2$s من أصل %3$s أيام، بنسبة %4$s بالمئة</string>
+    <string name="prayer_summary_breakdown_detail">في وقتها: %1$s • قضاء: %2$s • فاتت: %3$s</string>
+    <string name="prayer_summary_day_row_cd">%1$s، تم أداء %2$s</string>
+
+    <!-- +30 Min Prayer Tracking Reminder Notifications -->
+    <string name="notif_tracking_channel_name">تذكير تسجيل الصلوات (بعد ٣٠ دقيقة)</string>
+    <string name="notif_tracking_channel_desc">تذكير لطيف بعد نصف ساعة من وقت الصلاة لتسجيل أدائها</string>
+    <string name="notif_tracking_title">هل صلّيت %1$s؟</string>
+    <string name="notif_tracking_body">مضت نصف ساعة على وقت صلاة %1$s (%2$s). سجّل صلاتك الآن.</string>
+    <string name="notif_tracking_body_generic">مضت نصف ساعة على وقت صلاة %1$s. اضغط لتسجيل صلاتك.</string>
+    <string name="notif_tracking_action_prayed">صُلّيت في وقتها ✓</string>
+    <string name="settings_tracking_reminder_title">تذكير متابعة الصلاة (بعد ٣٠ دقيقة)</string>
+    <string name="settings_tracking_reminder_subtitle">يرسل تنبيهاً بعد نصف ساعة من كل صلاة إذا لم تُسجَّل بعد</string>
+    <string name="settings_test_tracking_reminder_now">تجربة تذكير تتبع الصلاة الآن</string>
+
+    <!-- Quran (المصحف الشريف) & View Options -->
+    <string name="quran_title">المصحف الشريف</string>
+    <string name="quran_loading">جارٍ تحميل مصحف المدينة المنورة…</string>
+    <string name="quran_authority_short_banner">مجمع الملك فهد لطباعة المصحف الشريف • حفص v18 (موثّق)</string>
+    <string name="quran_index_cd">فهرس السور والأجزاء والعلامات المرجعية</string>
+    <string name="quran_view_options_cd">خيارات عرض القراءة</string>
+    <string name="quran_authority_cd">المصدر المعتمد والتحقق من سلامة النص</string>
+    <string name="quran_index_title">فهرس المصحف</string>
+    <string name="quran_search_hint">ابحث عن سورة أو آية أو رقم صفحة…</string>
+    <string name="quran_jump_to_page">الانتقال إلى صفحة %1$s</string>
+    <string name="quran_tab_surahs">السور</string>
+    <string name="quran_tab_juzs">الأجزاء</string>
+    <string name="quran_tab_bookmarks">العلامات</string>
+    <string name="quran_search_verses_header">نتائج الآيات</string>
+    <string name="quran_bookmarks_empty">لا توجد علامات مرجعية محفوظة بعد</string>
+    <string name="quran_meccan">مكية</string>
+    <string name="quran_medinan">مدنية</string>
+    <string name="quran_ayah_count">%1$s آية</string>
+    <string name="quran_page_short">ص %1$s</string>
+    <string name="quran_juz_title">الجزء %1$s</string>
+    <string name="quran_ayah_number">الآية %1$s</string>
+    <string name="quran_prev_page">السابقة</string>
+    <string name="quran_next_page">التالية</string>
+    <string name="quran_prev_surah">السورة السابقة</string>
+    <string name="quran_next_surah">السورة التالية</string>
+    <string name="quran_page_footer">صفحة %1$s من %2$s</string>
+    <string name="quran_page_section_cd">سورة %1$s، من الآية %2$s إلى الآية %3$s، صفحة %4$s</string>
+    <string name="quran_bookmark_toggle_cd">إضافة أو إزالة علامة مرجعية</string>
+    <string name="quran_copy_ayah_cd">نسخ الآية</string>
+    <string name="quran_copied_ayah">تم نسخ الآية الكريمة</string>
+    <string name="quran_view_options_title">خيارات العرض</string>
+    <string name="quran_option_layout_title">نمط القراءة</string>
+    <string name="quran_mode_mushaf_page">صفحات المصحف (٦٠٤)</string>
+    <string name="quran_mode_verse_list">آية بآية (السور)</string>
+    <string name="quran_option_theme_title">مظهر الصفحة</string>
+    <string name="quran_theme_classic">ورق المصحف</string>
+    <string name="quran_theme_light">فاتح</string>
+    <string name="quran_theme_sepia">بني هادئ</string>
+    <string name="quran_theme_night">ليلي</string>
+    <string name="quran_option_script_title">الرسم والخط</string>
+    <string name="quran_script_uthmani">العثماني (مجمع الملك فهد)</string>
+    <string name="quran_script_imlaei">الإملائي المبسّط</string>
+    <string name="quran_option_font_size">حجم الخط</string>
+    <string name="quran_option_spacing_title">تباعد الأسطر</string>
+    <string name="quran_spacing_compact">مضغوط</string>
+    <string name="quran_spacing_comfortable">مريح</string>
+    <string name="quran_spacing_wide">واسع</string>
+    <string name="quran_option_fullscreen">وضع القراءة المركّز</string>
+    <string name="quran_option_fullscreen_sub">إخفاء الأشرطة أثناء القراءة</string>
+    <string name="quran_exit_fullscreen">إظهار الأشرطة</string>
+    <string name="quran_authority_dialog_title">مصدر المصحف المعتمد</string>
+    <string name="quran_authority_stats">%1$s سورة • %2$s صفحة • %3$s آية</string>
+    <string name="quran_authority_sha_verified">✓ تم التحقق من تطابق النص الرسمي (SHA-256: %1$s…)</string>
+    <string name="quran_authority_sha_mismatch">تنبيه: تعذّر التحقق من بصمة الملف</string>
+    <string name="quran_authority_source_url">المرجع الرسمي: %1$s</string>
+    <string name="quran_authority_verify_button">تحقق إضافي عبر الإنترنت</string>
+    <string name="quran_authority_online_checking">جارٍ المطابقة مع واجهة مصحف المدينة…</string>
+    <string name="quran_authority_online_ok">✓ تمت المطابقة بنجاح (%1$s سورة، الفاتحة مطابقة)</string>
+    <string name="quran_authority_online_fail">تعذّر التحقق عبر الإنترنت حالياً، النص المحلي موثّق بالبصمة</string>
+
+    <!-- Prayer Tracker Card Redesign -->
+    <string name="prayer_tracker_today_title">صلاتك اليوم</string>
+    <string name="prayer_tracker_report_link">التقرير</string>
+    <string name="prayer_tracker_open_report_cd">عرض التقرير الأسبوعي والشهري للصلاة</string>
+    <string name="prayer_tracker_circle_cd">%1$s، الحالة: %2$s. اضغط للتحديد</string>
+    <string name="prayer_tracker_selected_heading">صلاة %1$s</string>
+    <string name="prayer_status_prayed_short">صليت</string>
+    <string name="prayer_status_missed_button">فاتتني</string>
+    <string name="prayer_status_late_compact">قضاء</string>
+    <string name="prayer_tracker_clear_status">مسح</string>
+    <string name="prayer_tracker_compact_ratio">%1$s / %2$s</string>
+    <string name="prayer_location_pending_short">حسب الموقع الحالي</string>
+
+    <!-- Adhan Audio Options & Playback Service -->
+    <string name="settings_adhan_sound_title">صوت تنبيه الأذان</string>
+    <string name="settings_adhan_sound_subtitle">يُشغَّل عبر قناة التنبيهات/المنبه لثبات الصوت على جميع الأجهزة</string>
+    <string name="settings_adhan_sound_voice">صوت أذان حقيقي (مؤذن)</string>
+    <string name="settings_adhan_sound_voice_desc">أذان واضح بصوت الشيخ ناصر القطامي (ملكية عامة — مع زر إيقاف)</string>
+    <string name="settings_adhan_sound_chime">نغمة تنبيه قصيرة</string>
+    <string name="settings_adhan_sound_chime_desc">نغمة حجازية هادئة وقصيرة (٥ ثوانٍ)</string>
+    <string name="notif_fallback_channel_name">تنبيه الأذان الاحتياطي</string>
+    <string name="notif_fallback_channel_desc">تنبيه احتياطي عبر قناة المنبه عند تقييد التشغيل في الخلفية</string>
+    <string name="notif_action_stop_adhan">إيقاف الأذان</string>
+    <string name="settings_stop_adhan_now">إيقاف الأذان</string>
+
+    <!-- Developer Information & Sadaqah Jariyah -->
+    <string name="settings_developer_heading">تطوير وبرمجة</string>
+    <string name="settings_developer_name_role">محمد ناصر مبارك عبيد — مهندس برمجيات</string>
+    <string name="settings_developer_email">mohamed.nasser1992@gmail.com</string>
+    <string name="settings_developer_email_cd">مراسلة المبرمج عبر البريد الإلكتروني: mohamed.nasser1992@gmail.com</string>
+    <string name="settings_about_summary_title">نبذة عن التطبيق</string>
+    <string name="settings_about_summary_body">تطبيق إسلامي يجمع بين المسبحة والأذكار والقرآن الكريم ومواقيت الصلاة، صُمّم ليكون عوناً على ذكر الله.</string>
+    <string name="settings_sadaqah_title">صدقة جارية</string>
+    <string name="settings_sadaqah_body">أهدي ثواب هذا العمل إلى والديّ الغاليين، سائلاً الله أن يبارك في عمرهما، وأن يمتعهما بالصحة والعافية، وأن يجعل هذا العمل صدقة جارية عنهما، ونوراً لهما في الدنيا والآخرة.\n\n﴿رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا﴾\n\nنسألكم الدعاء لنا ولوالدينا 🤲</string>
+
+    <!-- Home Screen App Widgets -->
+    <string name="widget_prayer_title">مواقيت الصلاة</string>
+    <string name="widget_prayer_description">يعرض مواقيت الصلاة الخمس والصلاة القادمة والتاريخ الهجري على الشاشة الرئيسية</string>
+    <string name="widget_prayer_refresh_cd">تحديث مواقيت الصلاة</string>
+    <string name="widget_prayer_tap_to_setup">اضغط لفتح التطبيق وعرض مواقيت الصلاة</string>
+    <string name="widget_prayer_next_header">الصلاة القادمة: %1$s • %2$s</string>
+    <string name="widget_prayer_in_hm">بعد %1$s س %2$s د</string>
+    <string name="widget_prayer_in_m">بعد %1$s د</string>
+
+    <string name="widget_tasbih_title">المسبحة</string>
+    <string name="widget_tasbih_description">سبّح مباشرة من الشاشة الرئيسية مع حلقة تقدم وعداد متزامن مع التطبيق</string>
+    <string name="widget_tasbih_tap_cd">اضغط لزيادة عداد التسبيح</string>
+    <string name="widget_tasbih_today_label">اليوم: %1$s</string>
+    <string name="widget_tasbih_goal_reached_sub">اليوم: %1$s • ✓ أتممت الهدف</string>
+    <string name="widget_preview_prayer_header">الصلاة القادمة: العصر • بعد ١ س ٢٠ د</string>
+    <string name="widget_preview_prayer_sub">١٣ رَجَب ١٤٤٨ هـ  •  مكة المكرمة</string>
+    <string name="widget_preview_time_fajr">٠٥:١١</string>
+    <string name="widget_preview_time_dhuhr">١٢:١٥</string>
+    <string name="widget_preview_time_asr">٠٣:٢٤</string>
+    <string name="widget_preview_time_maghrib">٠٥:٤٧</string>
+    <string name="widget_preview_time_isha">٠٧:٠٥</string>
+    <string name="widget_preview_tasbih_today">اليوم: ١٢</string>
+    <string name="widget_preview_tasbih_count">١٢</string>
+    <string name="widget_preview_tasbih_target">/ ٣٣</string>
+
+    <!-- Daily Quran Wird Notifications & Quran Reading Stop Mark (علامة التوقف) -->
+    <string name="notif_quran_wird_channel_name">تنبيه الورد اليومي للقرآن الكريم</string>
+    <string name="notif_quran_wird_channel_desc">تذكير يومي بوردك من آيات القرآن الكريم مع آية مميزة ورابط للمتابعة</string>
+    <string name="notif_quran_wird_title">وردك اليومي • %1$s</string>
+    <string name="notif_quran_wird_body">%1$s\n%2$s • ص %3$s (%4$s٪ من الختمة)</string>
+    <string name="notif_quran_wird_action_read">قراءة الورد</string>
+    <string name="notif_quran_wird_action_done">أتممت الورد ✓</string>
+
+    <string name="settings_quran_wird_title">تنبيه الورد اليومي للقرآن الكريم</string>
+    <string name="settings_quran_wird_subtitle">يرسل تذكيراً يومياً بآيات من وردك القرآني المجدول</string>
+    <string name="settings_quran_wird_time_label">موعد تنبيه الورد اليومي</string>
+    <string name="settings_quran_wird_time_cd">تغيير موعد تنبيه الورد اليومي، المحدد حالياً: %1$s</string>
+    <string name="settings_quran_wird_pick_time_title">اختر وقت تنبيه الورد اليومي</string>
+    <string name="settings_quran_wird_count_label">مقدار الورد اليومي</string>
+    <string name="settings_quran_wird_count_chip">%1$s آيات</string>
+    <string name="settings_test_quran_wird_now">تجربة تنبيه الورد اليومي الآن</string>
+
+    <string name="quran_stop_mark_title">علامة التوقف</string>
+    <string name="quran_stop_mark_banner_set">علامة التوقف: %1$s • الآية %2$s (ص %3$s)</string>
+    <string name="quran_stop_mark_banner_empty">لم تحفظ علامة توقف بعد — احفظ موضعك للعودة إليه بسهولة</string>
+    <string name="quran_stop_mark_resume">متابعة القراءة</string>
+    <string name="quran_stop_mark_set_here">تثبيت هنا</string>
+    <string name="quran_stop_mark_move_here">نقل هنا</string>
+    <string name="quran_stop_mark_pick_ayah">تحديد آية</string>
+    <string name="quran_stop_mark_clear_cd">إزالة علامة التوقف</string>
+    <string name="quran_stop_mark_saved_msg">تم حفظ علامة التوقف عند %1$s — الآية %2$s (ص %3$s)</string>
+    <string name="quran_stop_mark_cleared_msg">تمت إزالة علامة التوقف</string>
+    <string name="quran_stop_mark_badge">علامة التوقف</string>
+    <string name="quran_stop_mark_pick_title">اختر موضع علامة التوقف في الصفحة %1$s</string>
+    <string name="quran_stop_mark_ayah_choice">%1$s — الآية %2$s</string>
+    <string name="quran_wird_bar_title">ورد اليوم: %1$s</string>
+    <string name="quran_wird_bar_done">✓ أتممت ورد اليوم (%1$s٪)</string>
+    <string name="quran_wird_go_btn">فتح الورد</string>
+    <string name="quran_wird_mark_done_btn">أتممت ✓</string>
+    <string name="quran_wird_done_msg">تقبل الله! تم حفظ إتمام ورد اليوم (%1$s٪ من المصحف)</string>
+
+    <!-- Worship Dashboard App Widget (Inspired by Prayer/Clock/Shortcuts Card) -->
+    <string name="widget_dashboard_title">لوحة الصلاة والقرآن</string>
+    <string name="widget_dashboard_description">يعرض الساعة، التاريخ الهجري والميلادي، الصلاة القادمة بشريط التقدم، والاختصارات السريعة للمصحف وصلاتي والأذكار</string>
+    <string name="widget_dash_tracker_ratio">صلاتك: %1$s / %2$s</string>
+    <string name="widget_dash_tasbih_today">التسبيح: %1$s</string>
+    <string name="widget_dash_wird_done">✓ أتممت ورد اليوم</string>
+    <string name="widget_dash_wird_pending">الورد: %1$s</string>
+    <string name="widget_dash_shortcut_wird">ورد اليوم</string>
+    <string name="widget_dash_shortcut_quran">المصحف</string>
+    <string name="widget_dash_shortcut_prayer">صلاتي</string>
+    <string name="widget_dash_shortcut_adhkar">الأذكار</string>
+    <string name="widget_dash_preview_city">مكة المكرمة</string>
+    <string name="widget_dash_preview_gregorian">الجمعة، ٢٥ ديسمبر</string>
+    <string name="widget_dash_preview_hijri">١٦ رجب ١٤٤٨ هـ</string>
+    <string name="widget_dash_preview_tracker">صلاتك: ٣ / ٥</string>
+    <string name="widget_dash_preview_tasbih">التسبيح: ٣٣</string>
+    <string name="widget_dash_preview_next">العصر</string>
+    <string name="widget_dash_preview_countdown">بعد ٠١:٢٠</string>
+
+    <!-- Adhkar Voice Reading (Accessibility TTS) -->
+    <string name="adhkar_listen">استماع</string>
+    <string name="adhkar_stop_listening">إيقاف القراءة</string>
+    <string name="adhkar_listen_cd">استماع إلى الذكر بالصوت: %1$s</string>
+    <string name="adhkar_stop_listening_cd">إيقاف قراءة الذكر بالصوت</string>
+    <string name="adhkar_tap_to_listen_banner">قراءة الذكر بالصوت عند النقر</string>
+    <string name="adhkar_tap_to_listen_hint">انقر على أي ذكر لسماعه بالصوت</string>
+    <string name="adhkar_use_in_tasbih">تسبيح به</string>
+    <string name="adhkar_use_in_tasbih_cd">تحديد الذكر للتسبيح: %1$s</string>
+    <string name="adhkar_tts_unavailable">محرك النطق الصوتي غير متوفر على هذا الجهاز. يرجى تفعيل خدمة تحويل النص إلى كلام من إعدادات أندرويد.</string>
+    <string name="adhkar_tts_arabic_missing">صوت اللغة العربية غير مثبّت في محرك النطق. يمكنك تنزيله من إعدادات تحويل النص إلى كلام في الجهاز.</string>
+    <string name="tasbih_listen_dhikr">استماع للذكر</string>
+    <string name="tasbih_stop_dhikr_voice">إيقاف الصوت</string>
+    <string name="settings_dhikr_speak_on_tap_title">قراءة الأذكار بالصوت عند النقر</string>
+    <string name="settings_dhikr_speak_on_tap_subtitle">ينطق الذكر بصوت واضح عند النقر عليه لمساعدة ذوي ضعف البصر</string>
+
+    <!-- Custom Multi-Alarm Adhkar & Tasbih Reminders -->
+    <string name="dhikr_reminders_title">منبهات الأذكار والتسبيح</string>
+    <string name="dhikr_reminders_subtitle">أنشئ عدة منبهات مخصصة بنص الذكر وعدد التكرارات اليومية وأيام الأسبوع</string>
+    <string name="dhikr_reminders_open_cd">فتح منبهات الأذكار والتسبيح</string>
+    <string name="dhikr_reminders_add_cd">إضافة منبه جديد للأذكار</string>
+    <string name="dhikr_reminders_empty_title">لا توجد منبهات أذكار بعد</string>
+    <string name="dhikr_reminders_empty_body">اضغط على زر (+) لإضافة منبه أو أكثر للتذكير بالأذكار والتسبيح في الأوقات والأيام التي تختارها.</string>
+    <string name="dhikr_reminder_dialog_add">إضافة منبه ذكر جديد</string>
+    <string name="dhikr_reminder_dialog_edit">تعديل منبه الذكر</string>
+    <string name="dhikr_reminder_title_label">اسم المنبه (اختياري)</string>
+    <string name="dhikr_reminder_title_placeholder">مثال: أذكار الصباح، استغفار، صلاة على النبي ﷺ</string>
+    <string name="dhikr_reminder_pick_existing">اختر من أذكارك أو اكتب نصاً مخصصاً</string>
+    <string name="dhikr_reminder_text_label">نص الذكر أو التسبيح (يظهر في الإشعار)</string>
+    <string name="dhikr_reminder_text_placeholder">مثال: سبحان الله وبحمده، سبحان الله العظيم</string>
+    <string name="dhikr_reminder_text_error">يرجى اختيار أو كتابة نص الذكر أولاً</string>
+    <string name="dhikr_reminder_start_time_label">وقت أول تنبيه</string>
+    <string name="dhikr_reminder_change_time">تغيير الوقت</string>
+    <string name="dhikr_reminder_repeats_label">عدد مرات الظهور في اليوم</string>
+    <string name="dhikr_reminder_repeats_value">%1$s مرة يومياً</string>
+    <string name="dhikr_reminder_repeats_once">مرة واحدة يومياً</string>
+    <string name="dhikr_reminder_interval_label">الفاصل بين التكرارات</string>
+    <string name="dhikr_reminder_interval_30m">٣٠ دقيقة</string>
+    <string name="dhikr_reminder_interval_60m">كل ساعة</string>
+    <string name="dhikr_reminder_interval_120m">كل ساعتين</string>
+    <string name="dhikr_reminder_interval_180m">كل ٣ ساعات</string>
+    <string name="dhikr_reminder_interval_240m">كل ٤ ساعات</string>
+    <string name="dhikr_reminder_times_preview">أوقات التنبيه اليومية: %1$s</string>
+    <string name="dhikr_reminder_days_label">أيام التكرار</string>
+    <string name="dhikr_reminder_days_everyday">يومياً</string>
+    <string name="dhikr_reminder_days_friday">الجمعة</string>
+    <string name="dhikr_reminder_days_error">يرجى اختيار يوم واحد على الأقل</string>
+    <string name="dhikr_reminder_test_now">تجربة الإشعار</string>
+    <string name="dhikr_reminder_saved_snackbar">تم حفظ وجدولة منبه الذكر بنجاح</string>
+    <string name="dhikr_reminder_deleted_snackbar">تم حذف منبه الذكر</string>
+    <string name="dhikr_reminder_test_sent">تم إرسال إشعار تجريبي بالذكر</string>
+    <string name="day_short_sat">س</string>
+    <string name="day_short_sun">ح</string>
+    <string name="day_short_mon">ن</string>
+    <string name="day_short_tue">ث</string>
+    <string name="day_short_wed">ر</string>
+    <string name="day_short_thu">خ</string>
+    <string name="day_short_fri">ج</string>
+    <string name="day_full_sat">السبت</string>
+    <string name="day_full_sun">الأحد</string>
+    <string name="day_full_mon">الاثنين</string>
+    <string name="day_full_tue">الثلاثاء</string>
+    <string name="day_full_wed">الأربعاء</string>
+    <string name="day_full_thu">الخميس</string>
+    <string name="day_full_fri">الجمعة</string>
+    <string name="notif_dhikr_reminder_channel_name">منبهات الأذكار والتسبيح</string>
+    <string name="notif_dhikr_reminder_chime_channel_name">منبهات الأذكار (نغمة التطبيق)</string>
+    <string name="notif_dhikr_reminder_silent_channel_name">منبهات الأذكار (صامت مع اهتزاز)</string>
+    <string name="notif_dhikr_reminder_custom_channel_name">منبهات الأذكار (%1$s)</string>
+    <string name="notif_dhikr_reminder_channel_desc">تنبيهات مخصصة لتذكيرك بالأذكار والتسبيح في الأوقات والأيام التي تحددها</string>
+    <string name="notif_dhikr_reminder_default_title">تذكير بالذكر والتسبيح</string>
+    <string name="notif_dhikr_reminder_action_tasbih">فتح المسبحة</string>
+    <string name="dhikr_reminder_sound_label">نغمة أو رنة المنبه</string>
+    <string name="dhikr_reminder_sound_default">نغمة الهاتف الافتراضية</string>
+    <string name="dhikr_reminder_sound_chime">نغمة التطبيق الهادئة</string>
+    <string name="dhikr_reminder_sound_custom">رنة من الهاتف</string>
+    <string name="dhikr_reminder_sound_silent">صامت (اهتزاز فقط)</string>
+    <string name="dhikr_reminder_pick_ringtone">اختيار رنة من الهاتف</string>
+    <string name="dhikr_reminder_ringtone_picker_title">اختر رنة أو نغمة لمنبه الأذكار</string>
+    <string name="dhikr_reminder_preview_tone">معاينة النغمة</string>
+    <string name="dhikr_reminder_stop_preview">إيقاف المعاينة</string>
+</resources>
+

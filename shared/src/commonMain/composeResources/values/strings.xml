@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">مسبحة و عبادة</string>
+    <string name="tab_tasbih">التسبيح</string>
+    <string name="tab_adhkar">الأذكار</string>
+    <string name="tab_prayer">المواقيت</string>
+    <string name="tab_tools">الأدوات</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="tasbih_free_mode">تسبيح حر</string>
+    <string name="tasbih_tap_hint">اضغط على الدائرة للتسبيح</string>
+    <string name="tasbih_today_total">مجموع اليوم</string>
+    <string name="tasbih_reset">إعادة تعيين</string>
+    <string name="adhkar_add">إضافة ذكر</string>
+    <string name="adhkar_listen">استماع</string>
+    <string name="adhkar_use_in_tasbih">تسبيح به</string>
+    <string name="prayer_refresh">تحديث</string>
+    <string name="prayer_today_tracker">صلاتك اليوم</string>
+    <string name="qibla_title">اتجاه القبلة</string>
+    <string name="hijri_title">التقويم الهجري</string>
+    <string name="reminders_title">منبهات الأذكار</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_haptics">الاهتزاز عند التسبيح</string>
+    <string name="settings_speak_on_tap">قراءة الذكر بالصوت عند النقر</string>
+    <string name="about_title">عن التطبيق وصدقة جارية</string>
+</resources>
